@@ -1,4 +1,3 @@
-![Students Performance Data Cleaning](file_00000000f2448211aaf807e55515984d.png)
 # Students Performance in Exams – Data Cleaning Project
 
 ## 1. Project Overview
